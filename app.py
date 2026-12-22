@@ -2,7 +2,7 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
-WELCOME = "Welcome to the DevOps Journey app by Anoop H!"
+WELCOME = "Welcome to the DevOps Journey app by Anoop H! [DEVELOP]"
 
 
 @app.route("/")
